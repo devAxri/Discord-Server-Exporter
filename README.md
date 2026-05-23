@@ -18,7 +18,7 @@ The bot creates a timestamped backup folder, saves each text channel’s message
 
 Each run creates a new folder inside `backups/` using the current date and time.
 
-\```txt
+```txt
 backups/
 └── 2026-05-23_14-30-10/
     ├── 123456789012345678_general/
@@ -28,16 +28,16 @@ backups/
     └── 234567890123456789_announcements/
         ├── messages.txt
         └── attachments/
-\```
+```
 
 Each `messages.txt` file follows this format:
 
-\```txt
+```txt
 [time] author_name (author_id): message
 
 [2026-05-23 14:25:01] ExampleUser (123456789): Hello world!
     [attachment saved] backups/...
-\```
+```
 
 ## Security
 
@@ -47,16 +47,16 @@ Never commit your bot token or share it publicly.
 
 Run the bot directly with Python:
 
-\```bash
+```bash
 python main.py
-\```
+```
 
 I personally run it with Docker like this:
 
-\```bash
+```bash
 docker build -t chat-exporter .
 docker run -v "$(pwd)/backups:/backups" chat-exporter
-\```
+```
 
 The Docker command mounts your local `backups/` folder into the container so backups are saved outside the container and remain available after it exits.
 
