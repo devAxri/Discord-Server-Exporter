@@ -6,6 +6,7 @@ The bot creates a timestamped backup folder, saves each text channel’s message
 
 ## Features
 
+- Usable as a Docker container
 - Backs up all text channels in a Discord server
 - Saves messages in chronological order
 - Downloads message attachments
@@ -59,6 +60,10 @@ docker run -v "$(pwd)/backups:/backups" chat-exporter
 ```
 
 The Docker command mounts your local `backups/` folder into the container so backups are saved outside the container and remain available after it exits.
+
+## Todo
+
+- Sanitization for Windows-based systems.
 
 ## License
 
